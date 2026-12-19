@@ -1,8 +1,8 @@
 class MobiusHotlineServer < Formula
   desc "Mobius Hotline server"
   homepage "https://github.com/jhalter/mobius"
-  url "https://github.com/jhalter/mobius/archive/refs/tags/v0.24.1.tar.gz"
-  sha256 "f6c31e85f870b6d2f200821dac64905807f46feecebbcdaeb0ca8a3102a21a39"
+  url "https://github.com/jhalter/mobius/archive/refs/tags/v0.24.2.tar.gz"
+  sha256 "d5a0208aa7d50c3044fd1263f8d4bc1c32098e01b5b0007d206a270e195f88b9"
   license "MIT"
 
   depends_on "go" => :build
